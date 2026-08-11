@@ -2,15 +2,15 @@
   "name": "@dojofoo/effect-ts",
   "version": "0.0.6",
   "description": "Learn Effect through 40 hands-on katas guided by an AI sensei.",
+  "author": "Tom Siwik",
   "homepage": "https://dojo.foo/courses/dojofoo/effect-ts",
   "bugs": {
-    "url": "https://github.com/dojofoo/dojofoo/issues"
+    "url": "https://github.com/dojofoo/effect-ts/issues"
   },
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dojofoo/dojofoo",
-    "directory": "dojos/effect-ts"
+    "url": "https://github.com/dojofoo/effect-ts"
   },
   "license": "MIT",
   "publishConfig": {
@@ -34,7 +34,7 @@
     "effect": "^3.22.1"
   },
   "peerDependencies": {
-    "@dojofoo/config": "workspace:*"
+    "@dojofoo/config": "^0.0.6"
   },
   "devDependencies": {
     "@types/node": "^26.1.2",

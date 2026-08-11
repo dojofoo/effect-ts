@@ -2,7 +2,11 @@
   "$schema": "https://dojo.foo/schema/v1/dojo.json",
   "name": "@dojofoo/effect-ts",
   "version": "0.0.1",
-  "description": "Master Effect-TS through 40 hands-on katas",
+  "description": "Master Effect through 40 hands-on katas.",
+  "author": "Tom Siwik",
+  "language": "TypeScript",
+  "framework": "Effect",
+  "tags": ["Functional programming"],
   "runner": { "adapter": "vitest", "coverage": true },
 
   "test": "pnpm vitest run {template}",

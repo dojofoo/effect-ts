@@ -1,4 +1,4 @@
-# Effect-TS Kata Dojo
+# Effect TS
 
 Hands-on katas for learning Effect-TS. Use `/kata` to begin.
 
